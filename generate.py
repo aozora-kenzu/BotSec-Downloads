@@ -45,11 +45,19 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SITE_URL = "https://apps.botsec.dev/"
-DESCRIPTION = (
-    "Free portable Windows apps by Aozora Kenzu (AKZ Team): AI coding agents, "
-    "MCP tools, local dev stacks, and system utilities. Single-file .exe, "
-    "no installer — KryonDesk, AgyDesk, MCPilotUI, DomaiNation, and more."
-)
+
+
+def build_description(apps):
+    """Bangun meta description otomatis dari katalog agar tidak basi.
+
+    Memakai jumlah aplikasi dan empat nama pertama sesuai urutan tampil
+    kartu di apps.json, tanpa menyebut versi.
+    """
+    names = ", ".join(app["name"] for app in apps[:4])
+    return (
+        f"{len(apps)} free portable Windows apps by Aozora Kenzu (AKZ Team) "
+        f"— {names}, and more. Single-file .exe, no installer."
+    )
 
 # Inline SVG icons (stroke style, 24x24), same set as the PHP site.
 ICONS = {
@@ -281,6 +289,7 @@ def render_card(owner, app):
 
 
 def render_index(owner, apps):
+    description = build_description(apps)
     count = len(apps)
     noun = "app" if count == 1 else "apps"
     preview = apps[:4]
@@ -317,17 +326,17 @@ def render_index(owner, apps):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portable Windows Apps — Download | AKZ Team</title>
-<meta name="description" content="{e(DESCRIPTION)}">
+<meta name="description" content="{e(description)}">
 <link rel="canonical" href="{SITE_URL}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AKZ Team">
 <meta property="og:title" content="Portable Windows Apps — Download | AKZ Team">
-<meta property="og:description" content="{e(DESCRIPTION)}">
+<meta property="og:description" content="{e(description)}">
 <meta property="og:url" content="{SITE_URL}">
 <meta property="og:image" content="{SITE_URL}logo.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Portable Windows Apps — Download | AKZ Team">
-<meta name="twitter:description" content="{e(DESCRIPTION)}">
+<meta name="twitter:description" content="{e(description)}">
 <meta name="twitter:image" content="{SITE_URL}logo.png">
 <script type="application/ld+json">{render_json_ld(owner, apps)}</script>
 <link rel="icon" href="favicon.ico" type="image/x-icon">

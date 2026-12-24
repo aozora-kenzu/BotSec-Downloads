@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### Changed
+- Meta description (and Open Graph/Twitter descriptions) is now built
+  automatically from `apps.json` — app count plus the first four app
+  names — instead of a hand-written constant, so it can no longer go
+  stale when apps are added or removed.
+
 ### Added
 - Static GitHub Pages version of the apps.botsec.dev download catalog,
   prepared locally on 2026-12-23 from the live PHP site on plus-two.
