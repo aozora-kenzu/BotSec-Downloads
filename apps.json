@@ -572,6 +572,28 @@
      "size": "50.9 MiB"
     }
    ]
+  },
+  {
+   "name": "VSocks",
+   "repo": "VSocks",
+   "tag": "v1.0.0",
+   "version": "v1.0.0",
+   "lang": "C#",
+   "icon": "globe",
+   "icon_file": "https://raw.githubusercontent.com/aozora-kenzu/VSocks/main/src/VSocks.App/Assets/appicon.png",
+   "desc": "Portable free HTTP/SOCKS5 proxy manager and checker with latency, exit IP, country and anonymity detection, plus one-click Windows system proxy apply.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "VSocks-v1.0.0-win-x64-portable.zip",
+     "size": "51.3 MiB"
+    },
+    {
+     "label": "Single EXE",
+     "name": "VSocks.exe",
+     "size": "56.7 MiB"
+    }
+   ]
   }
  ]
 }
