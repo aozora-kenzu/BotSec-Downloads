@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Added
+- CheckUS card (26 apps total) with its real repository icon loaded
+  from the CheckUS repo; `generate.py` now accepts absolute icon URLs.
+
 ### Changed
 - Meta description (and Open Graph/Twitter descriptions) is now built
   automatically from `apps.json` — app count plus the first four app

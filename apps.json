@@ -1,555 +1,577 @@
 {
-  "_comment": "Fallback catalog data for apps.botsec.dev, extracted from the live index.php $apps array on 2026-12-23. generate.py refreshes tag/version/files from GitHub Releases at build time and keeps these values when the API is unreachable.",
-  "owner": "aozora-kenzu",
-  "apps": [
+ "_comment": "Fallback catalog data for apps.botsec.dev, extracted from the live index.php $apps array on 2026-12-23. generate.py refreshes tag/version/files from GitHub Releases at build time and keeps these values when the API is unreachable.",
+ "owner": "aozora-kenzu",
+ "apps": [
+  {
+   "name": "Terminal-Beautifier",
+   "repo": "Terminal-Beautifier",
+   "tag": "v1.0.5",
+   "version": "v1.0.5",
+   "lang": "C#",
+   "icon": "terminal",
+   "icon_file": "icons/terminal-beautifier.png",
+   "desc": "One-click Windows terminal beautifier (PowerShell 5/7, CMD & Windows Terminal). Starship presets, IoskeleyMono Nerd Font, eza, Clink, and portable backup/restore.",
+   "files": [
     {
-      "name": "Terminal-Beautifier",
-      "repo": "Terminal-Beautifier",
-      "tag": "v1.0.5",
-      "version": "v1.0.5",
-      "lang": "C#",
-      "icon": "terminal",
-      "icon_file": "icons/terminal-beautifier.png",
-      "desc": "One-click Windows terminal beautifier (PowerShell 5/7, CMD & Windows Terminal). Starship presets, IoskeleyMono Nerd Font, eza, Clink, and portable backup/restore.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "TerminalBeautifier-v1.0.5-win-x64-portable.zip",
-          "size": "76.5 MB"
-        },
-        {
-          "label": "Installer EXE",
-          "name": "TerminalBeautifier.exe",
-          "size": "85.7 MB"
-        }
-      ]
+     "label": "Portable ZIP",
+     "name": "TerminalBeautifier-v1.0.5-win-x64-portable.zip",
+     "size": "76.5 MB"
     },
     {
-      "name": "ZedCopy",
-      "repo": "ZedCopy",
-      "tag": "v1.0.3",
-      "version": "v1.0.3",
-      "lang": "C#",
-      "icon": "copy",
-      "icon_file": "icons/zedcopy.png",
-      "desc": "Fast, lightweight portable Windows GUI for multi-threaded Robocopy (/MT:1-128), safe recursive file deletion, and a native internet speed test. Built with .NET 10 and Avalonia UI.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "ZedCopy-v1.0.3-win-x64-portable.zip",
-          "size": "42.3 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "ZedCopy.exe",
-          "size": "47.5 MB"
-        }
-      ]
-    },
-    {
-      "name": "WinFTP",
-      "repo": "WinFTP",
-      "tag": "v1.0.1",
-      "version": "v1.0.1",
-      "lang": "C#",
-      "icon": "globe",
-      "icon_file": "icons/winftp.png",
-      "desc": "Portable Windows dual-pane FTP, FTPS, SFTP, and interactive SSH desktop client built with .NET 10 and Avalonia UI 12 — zero WebView2, AES-256-GCM vault, and TOFU host-key checks.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "WinFTP-v1.0.1-win-x64-portable.zip",
-          "size": "47.7 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "WinFTP.exe",
-          "size": "52.9 MB"
-        }
-      ]
-    },
-    {
-      "name": "EnvStackUI_v2",
-      "repo": "EnvStackUI_v2",
-      "tag": "v2.0.1",
-      "version": "v2.0.1",
-      "lang": "C#",
-      "icon": "layers",
-      "icon_file": "icons/envstackui.png",
-      "desc": "100% portable Windows local dev stack and multi-runtime manager (Apache, Nginx, PHP, MariaDB, PostgreSQL, Redis, Mailpit) built with .NET 10 and Avalonia UI 12.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "EnvStackUI-v2.0.1-win-x64-portable.zip",
-          "size": "47.6 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "EnvStackUI.exe",
-          "size": "52.9 MB"
-        }
-      ]
-    },
-    {
-      "name": "Windows-Path-Manager",
-      "repo": "Windows-Path-Manager",
-      "tag": "v0.1.2",
-      "version": "v0.1.2",
-      "lang": "TypeScript",
-      "icon": "route",
-      "icon_file": "icons/windows-path-manager.png",
-      "desc": "Portable Windows User PATH manager (HKCU, no Admin/UAC), with a Zed.dev-style UI, cross-folder conflict detection, and snapshots.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "WindowsPathManager-v0.1.2-win-x64-portable.zip",
-          "size": "2.2 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "WindowsPathManager.exe",
-          "size": "4.3 MB"
-        }
-      ]
-    },
-    {
-      "name": "UniDevUI",
-      "repo": "UniDevUI-Portable",
-      "tag": "v2.0.7",
-      "version": "v2.0.7",
-      "lang": "C#",
-      "icon": "code",
-      "icon_file": "icons/unidevui.png",
-      "desc": "Portable Windows developer runtimes and multi-ecosystem package manager built with .NET 10 and Avalonia UI — zero WebView2, silent installs, and update tracking.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "UniDevUI-v2.0.7-win-x64-portable.zip",
-          "size": "42.6 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "UniDevUI.exe",
-          "size": "47.8 MB"
-        }
-      ]
-    },
-    {
-      "name": "MeNote",
-      "repo": "MeNote",
-      "tag": "v1.2.0",
-      "version": "v1.2.0",
-      "lang": "TypeScript",
-      "icon": "note",
-      "icon_file": "icons/menote.png",
-      "desc": "Portable offline Windows notepad vault and multi-format note manager built with Go, Wails v2, React 19, CodeMirror 6, and SQLite with AES-256-GCM encryption.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "MeNote-v1.2.0-win-x64-portable.zip",
-          "size": "17.0 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "MeNote.exe",
-          "size": "33.0 MB"
-        }
-      ]
-    },
-    {
-      "name": "APIDeskUI",
-      "repo": "APIDeskUI",
-      "tag": "v1.0.2",
-      "version": "v1.0.2",
-      "lang": "C#",
-      "icon": "message",
-      "icon_file": "icons/apideskui.png",
-      "desc": "Portable Windows desktop coding agent and chat GUI for custom LLM APIs (OpenAI-compatible, Anthropic, Gemini) with built-in tools and an MCP client.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "APIDeskUI-v1.0.2-win-x64-portable.zip",
-          "size": "45.3 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "APIDeskUI.exe",
-          "size": "50.5 MB"
-        }
-      ]
-    },
-    {
-      "name": "BotSec TempMail",
-      "repo": "BotSec-TempMail-Desktop",
-      "tag": "v1.0.4",
-      "version": "v1.0.4",
-      "lang": "Rust",
-      "icon": "mail",
-      "desc": "Portable, frameless, receive-only temporary email client for Windows, built with Rust and Tauri v2 with a Zed-inspired dark UI.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "BotSec-TempMail-v1.0.4-win-x64.zip",
-          "size": "2.2 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "BotSec-TempMail-v1.0.4-win-x64.exe",
-          "size": "4.0 MB"
-        }
-      ]
-    },
-    {
-      "name": "Build-Cleaner",
-      "repo": "Build-Cleaner",
-      "tag": "v2.0.0",
-      "version": "v2.0.0",
-      "lang": "C#",
-      "icon": "trash",
-      "icon_file": "icons/build-cleaner.png",
-      "desc": "Portable Windows utility built with .NET 10 and Avalonia UI 12 for scanning and cleaning developer build artifacts and temporary caches.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "BuildCleaner-v2.0.0-win-x64-portable.zip",
-          "size": "45.4 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "BuildCleaner.exe",
-          "size": "50.7 MB"
-        }
-      ]
-    },
-    {
-      "name": "DomaiNation",
-      "repo": "DomaiNation",
-      "tag": "v1.0.3",
-      "version": "v1.0.3",
-      "lang": "C#",
-      "icon": "cloud",
-      "icon_file": "icons/domaination.png",
-      "desc": "Portable Windows desktop app (.NET 10 + Avalonia UI 12, zero WebView2) for centralized Cloudflare multi-account, DNS, SSL/TLS, WAF, redirects, and Zero Trust tunnels.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "DomaiNation-v1.0.3-win-x64-portable.zip",
-          "size": "46.6 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "DomaiNation.exe",
-          "size": "51.9 MB"
-        }
-      ]
-    },
-    {
-      "name": "GCopilotUI",
-      "repo": "GCopilotUI",
-      "tag": "v1.0.8",
-      "version": "v1.0.8",
-      "lang": "C#",
-      "icon": "cpu",
-      "icon_file": "icons/gcopilotui.png",
-      "desc": "Portable single-file Windows desktop GUI for terminal-free GitHub Copilot CLI via ACP (Agent Client Protocol), built with .NET 10 and Avalonia UI 12 — zero WebView2.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "GCopilotUI-v1.0.8-win-x64-portable.zip",
-          "size": "51.9 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "GCopilotUI.exe",
-          "size": "57.3 MB"
-        }
-      ]
-    },
-    {
-      "name": "KryonDesk",
-      "repo": "KryonDesk",
-      "tag": "v1.0.8",
-      "version": "v1.0.8",
-      "lang": "C#",
-      "icon": "sparkle",
-      "icon_file": "icons/kryondesk.png",
-      "desc": "Portable Windows multi-provider AI agentic desktop workspace (.NET 10 + Avalonia UI 12) for OpenAI, OpenRouter, Anthropic, Gemini, GitHub Copilot CLI & Custom APIs.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "KryonDesk-v1.0.8-win-x64-portable.zip",
-          "size": "59.9 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "KryonDesk.exe",
-          "size": "65.5 MB"
-        }
-      ]
-    },
-    {
-      "name": "AgyDesk",
-      "repo": "AgyDesk",
-      "tag": "v1.0.3",
-      "version": "v1.0.3",
-      "lang": "C#",
-      "icon": "sparkle",
-      "icon_file": "icons/agydesk.png",
-      "desc": "Portable Windows desktop workspace dedicated to Google Antigravity CLI (agy acp) with isolated OAuth, live quotas, rewind, MCP tools, and OLED dark UI.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "AgyDesk-v1.0.3-win-x64-portable.zip",
-          "size": "60.0 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "AgyDesk.exe",
-          "size": "65.5 MB"
-        }
-      ]
-    },
-    {
-      "name": "Muse-Desktop",
-      "repo": "Muse-Desktop",
-      "tag": "v1.0.0",
-      "version": "v1.0.0",
-      "lang": "C#",
-      "icon": "sparkle",
-      "icon_file": "icons/muse-desktop.png",
-      "desc": "Unofficial portable multi-account Windows desktop client for Muse AI (.NET 10, Avalonia UI 12, WebView2).",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "MuseDesktop-v1.0.0-win-x64-portable.zip",
-          "size": "65.2 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "MuseDesktop.exe",
-          "size": "70.9 MB"
-        }
-      ]
-    },
-    {
-      "name": "SysBar",
-      "repo": "SysBar",
-      "tag": "v1.0.0",
-      "version": "v1.0.0",
-      "lang": "C++",
-      "icon": "cpu",
-      "icon_file": "icons/sysbar.png",
-      "desc": "Ultra-lightweight native C++20 Windows 10/11 taskbar system monitor (CPU, GPU, RAM, Disk, Net, Storage, Sparklines) — 100% portable single-file.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "SysBar-v1.0.0-win-x64-portable.zip",
-          "size": "4.4 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "SysBar.exe",
-          "size": "11.1 MB"
-        }
-      ]
-    },
-    {
-      "name": "AppDock",
-      "repo": "AppDock",
-      "tag": "v1.0.2",
-      "version": "v1.0.2",
-      "lang": "C#",
-      "icon": "layers",
-      "icon_file": "icons/appdock.png",
-      "desc": "Universal portable Windows application launcher with macOS-style Desktop Dock, 3-Tab Launchpad, Top Status Bar, live window hover previews, and batch/single folder auto-scan (.NET 10 + Avalonia UI 12).",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "AppDock-v1.0.2-win-x64-portable.zip",
-          "size": "46.4 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "AppDock.exe",
-          "size": "51.6 MB"
-        }
-      ]
-    },
-    {
-      "name": "MCPilotUI",
-      "repo": "MCPilotUI",
-      "tag": "v1.1.3",
-      "version": "v1.1.3",
-      "lang": "C#",
-      "icon": "server",
-      "icon_file": "icons/mcpilotui.png",
-      "desc": "Portable Avalonia .NET 10 manager for a local MCP server with Cloudflare Tunnel and self-hosted frp tunnel — four modes: Cloudflare, frp, Both, and Fallback.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "MCPilotUI-v1.1.3-win-x64-portable.zip",
-          "size": "43.7 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "MCPilotUI.exe",
-          "size": "48.9 MB"
-        }
-      ]
-    },
-    {
-      "name": "MuGenAI",
-      "repo": "MuGenAI",
-      "tag": "v1.1.2",
-      "version": "v1.1.2",
-      "lang": "C#",
-      "icon": "sparkle",
-      "icon_file": "icons/mugenai.png",
-      "desc": "Portable Windows desktop client for Muse and Gemini, built with .NET 10, Avalonia UI 12, and WebView2.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "MuGenAI-v1.1.2-win-x64-portable.zip",
-          "size": "65.0 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "MuGenAI.exe",
-          "size": "70.7 MB"
-        }
-      ]
-    },
-    {
-      "name": "MuGenAI CEF",
-      "repo": "MuGenAI-CEF",
-      "tag": "v2.1.2",
-      "version": "v2.1.2",
-      "lang": "C#",
-      "icon": "sparkle",
-      "icon_file": "icons/mugenai-cef.png",
-      "desc": "Portable single-file Windows multi-account launcher and CEF desktop client for Muse and Gemini, built with .NET 10, Avalonia UI 12, and an on-demand CEF runtime.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "MuGenAI-CEF-v2.1.2-win-x64-portable.zip",
-          "size": "65.0 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "MuGenAI-CEF.exe",
-          "size": "70.7 MB"
-        }
-      ]
-    },
-    {
-      "name": "QuickFind",
-      "repo": "QuickFind",
-      "tag": "v1.0.1",
-      "version": "v1.0.1",
-      "lang": "C#",
-      "icon": "search",
-      "icon_file": "icons/quickfind.png",
-      "desc": "Portable instant Windows file and folder search utility built with .NET 10 and Avalonia UI, featuring hybrid NTFS MFT plus parallel indexing and live preview.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "QuickFind-v1.0.1-win-x64-portable.zip",
-          "size": "46.6 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "QuickFind.exe",
-          "size": "51.8 MB"
-        }
-      ]
-    },
-    {
-      "name": "SplitConnect",
-      "repo": "SplitConnect",
-      "tag": "v1.1.2",
-      "version": "v1.1.2",
-      "lang": "C#",
-      "icon": "shuffle",
-      "icon_file": "icons/splitconnect.png",
-      "desc": "Portable Windows per-application network adapter router (SOCKS5/HTTP CONNECT plus bound DNS) built with .NET 10 and Avalonia UI 12.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "SplitConnect-v1.1.2-win-x64-portable.zip",
-          "size": "44.7 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "SplitConnect.exe",
-          "size": "50.0 MB"
-        }
-      ]
-    },
-    {
-      "name": "DockDesk",
-      "repo": "DockDesk",
-      "tag": "v1.0.1",
-      "version": "v1.0.1",
-      "lang": "C#",
-      "icon": "layers",
-      "icon_file": "icons/dockdesk.png",
-      "desc": "Portable Windows desktop app (.NET 10 + Avalonia UI 12 + SSH.NET) for Multi-VPS readiness auditing, Docker Engine lifecycle, 3-source image management & container orchestration over SSH.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "DockDesk-v1.0.1-win-x64-portable.zip",
-          "size": "48.5 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "DockDesk.exe",
-          "size": "53.8 MB"
-        }
-      ]
-    },
-    {
-      "name": "WideGit",
-      "repo": "WideGit",
-      "tag": "v0.1.6",
-      "version": "v0.1.6",
-      "lang": "C#",
-      "icon": "git",
-      "icon_file": "icons/widegit.png",
-      "desc": "Native portable Windows Git clone and pull manager built with .NET 10 and Avalonia UI 12 — zero WebView2, parallel scanner, live clone progress, and safe.directory handling.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "WideGit-v0.1.6-win-x64-portable.zip",
-          "size": "41.6 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "WideGit.exe",
-          "size": "46.8 MB"
-        }
-      ]
-    },
-    {
-      "name": "WinSlim",
-      "repo": "WinSlim",
-      "tag": "v1.0.3",
-      "version": "v1.0.3",
-      "lang": "C#",
-      "icon": "feather",
-      "icon_file": "icons/winslim.png",
-      "desc": "Portable single-file Windows 10/11 runtime debloater, optimizer, Defender controller, and shell customizer built with .NET 10 and Avalonia UI 12.",
-      "files": [
-        {
-          "label": "Portable ZIP",
-          "name": "WinSlim-v1.0.3-win-x64-portable.zip",
-          "size": "45.0 MB"
-        },
-        {
-          "label": "Portable EXE",
-          "name": "WinSlim.exe",
-          "size": "50.2 MB"
-        }
-      ]
+     "label": "Installer EXE",
+     "name": "TerminalBeautifier.exe",
+     "size": "85.7 MB"
     }
-  ]
+   ]
+  },
+  {
+   "name": "ZedCopy",
+   "repo": "ZedCopy",
+   "tag": "v1.0.3",
+   "version": "v1.0.3",
+   "lang": "C#",
+   "icon": "copy",
+   "icon_file": "icons/zedcopy.png",
+   "desc": "Fast, lightweight portable Windows GUI for multi-threaded Robocopy (/MT:1-128), safe recursive file deletion, and a native internet speed test. Built with .NET 10 and Avalonia UI.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "ZedCopy-v1.0.3-win-x64-portable.zip",
+     "size": "42.3 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "ZedCopy.exe",
+     "size": "47.5 MB"
+    }
+   ]
+  },
+  {
+   "name": "WinFTP",
+   "repo": "WinFTP",
+   "tag": "v1.0.1",
+   "version": "v1.0.1",
+   "lang": "C#",
+   "icon": "globe",
+   "icon_file": "icons/winftp.png",
+   "desc": "Portable Windows dual-pane FTP, FTPS, SFTP, and interactive SSH desktop client built with .NET 10 and Avalonia UI 12 — zero WebView2, AES-256-GCM vault, and TOFU host-key checks.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "WinFTP-v1.0.1-win-x64-portable.zip",
+     "size": "47.7 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "WinFTP.exe",
+     "size": "52.9 MB"
+    }
+   ]
+  },
+  {
+   "name": "EnvStackUI_v2",
+   "repo": "EnvStackUI_v2",
+   "tag": "v2.0.1",
+   "version": "v2.0.1",
+   "lang": "C#",
+   "icon": "layers",
+   "icon_file": "icons/envstackui.png",
+   "desc": "100% portable Windows local dev stack and multi-runtime manager (Apache, Nginx, PHP, MariaDB, PostgreSQL, Redis, Mailpit) built with .NET 10 and Avalonia UI 12.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "EnvStackUI-v2.0.1-win-x64-portable.zip",
+     "size": "47.6 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "EnvStackUI.exe",
+     "size": "52.9 MB"
+    }
+   ]
+  },
+  {
+   "name": "Windows-Path-Manager",
+   "repo": "Windows-Path-Manager",
+   "tag": "v0.1.2",
+   "version": "v0.1.2",
+   "lang": "TypeScript",
+   "icon": "route",
+   "icon_file": "icons/windows-path-manager.png",
+   "desc": "Portable Windows User PATH manager (HKCU, no Admin/UAC), with a Zed.dev-style UI, cross-folder conflict detection, and snapshots.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "WindowsPathManager-v0.1.2-win-x64-portable.zip",
+     "size": "2.2 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "WindowsPathManager.exe",
+     "size": "4.3 MB"
+    }
+   ]
+  },
+  {
+   "name": "UniDevUI",
+   "repo": "UniDevUI-Portable",
+   "tag": "v2.0.7",
+   "version": "v2.0.7",
+   "lang": "C#",
+   "icon": "code",
+   "icon_file": "icons/unidevui.png",
+   "desc": "Portable Windows developer runtimes and multi-ecosystem package manager built with .NET 10 and Avalonia UI — zero WebView2, silent installs, and update tracking.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "UniDevUI-v2.0.7-win-x64-portable.zip",
+     "size": "42.6 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "UniDevUI.exe",
+     "size": "47.8 MB"
+    }
+   ]
+  },
+  {
+   "name": "MeNote",
+   "repo": "MeNote",
+   "tag": "v1.2.0",
+   "version": "v1.2.0",
+   "lang": "TypeScript",
+   "icon": "note",
+   "icon_file": "icons/menote.png",
+   "desc": "Portable offline Windows notepad vault and multi-format note manager built with Go, Wails v2, React 19, CodeMirror 6, and SQLite with AES-256-GCM encryption.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "MeNote-v1.2.0-win-x64-portable.zip",
+     "size": "17.0 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "MeNote.exe",
+     "size": "33.0 MB"
+    }
+   ]
+  },
+  {
+   "name": "APIDeskUI",
+   "repo": "APIDeskUI",
+   "tag": "v1.0.2",
+   "version": "v1.0.2",
+   "lang": "C#",
+   "icon": "message",
+   "icon_file": "icons/apideskui.png",
+   "desc": "Portable Windows desktop coding agent and chat GUI for custom LLM APIs (OpenAI-compatible, Anthropic, Gemini) with built-in tools and an MCP client.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "APIDeskUI-v1.0.2-win-x64-portable.zip",
+     "size": "45.3 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "APIDeskUI.exe",
+     "size": "50.5 MB"
+    }
+   ]
+  },
+  {
+   "name": "BotSec TempMail",
+   "repo": "BotSec-TempMail-Desktop",
+   "tag": "v1.0.4",
+   "version": "v1.0.4",
+   "lang": "Rust",
+   "icon": "mail",
+   "desc": "Portable, frameless, receive-only temporary email client for Windows, built with Rust and Tauri v2 with a Zed-inspired dark UI.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "BotSec-TempMail-v1.0.4-win-x64.zip",
+     "size": "2.2 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "BotSec-TempMail-v1.0.4-win-x64.exe",
+     "size": "4.0 MB"
+    }
+   ]
+  },
+  {
+   "name": "Build-Cleaner",
+   "repo": "Build-Cleaner",
+   "tag": "v2.0.0",
+   "version": "v2.0.0",
+   "lang": "C#",
+   "icon": "trash",
+   "icon_file": "icons/build-cleaner.png",
+   "desc": "Portable Windows utility built with .NET 10 and Avalonia UI 12 for scanning and cleaning developer build artifacts and temporary caches.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "BuildCleaner-v2.0.0-win-x64-portable.zip",
+     "size": "45.4 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "BuildCleaner.exe",
+     "size": "50.7 MB"
+    }
+   ]
+  },
+  {
+   "name": "DomaiNation",
+   "repo": "DomaiNation",
+   "tag": "v1.0.3",
+   "version": "v1.0.3",
+   "lang": "C#",
+   "icon": "cloud",
+   "icon_file": "icons/domaination.png",
+   "desc": "Portable Windows desktop app (.NET 10 + Avalonia UI 12, zero WebView2) for centralized Cloudflare multi-account, DNS, SSL/TLS, WAF, redirects, and Zero Trust tunnels.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "DomaiNation-v1.0.3-win-x64-portable.zip",
+     "size": "46.6 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "DomaiNation.exe",
+     "size": "51.9 MB"
+    }
+   ]
+  },
+  {
+   "name": "GCopilotUI",
+   "repo": "GCopilotUI",
+   "tag": "v1.0.8",
+   "version": "v1.0.8",
+   "lang": "C#",
+   "icon": "cpu",
+   "icon_file": "icons/gcopilotui.png",
+   "desc": "Portable single-file Windows desktop GUI for terminal-free GitHub Copilot CLI via ACP (Agent Client Protocol), built with .NET 10 and Avalonia UI 12 — zero WebView2.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "GCopilotUI-v1.0.8-win-x64-portable.zip",
+     "size": "51.9 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "GCopilotUI.exe",
+     "size": "57.3 MB"
+    }
+   ]
+  },
+  {
+   "name": "KryonDesk",
+   "repo": "KryonDesk",
+   "tag": "v1.0.8",
+   "version": "v1.0.8",
+   "lang": "C#",
+   "icon": "sparkle",
+   "icon_file": "icons/kryondesk.png",
+   "desc": "Portable Windows multi-provider AI agentic desktop workspace (.NET 10 + Avalonia UI 12) for OpenAI, OpenRouter, Anthropic, Gemini, GitHub Copilot CLI & Custom APIs.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "KryonDesk-v1.0.8-win-x64-portable.zip",
+     "size": "59.9 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "KryonDesk.exe",
+     "size": "65.5 MB"
+    }
+   ]
+  },
+  {
+   "name": "AgyDesk",
+   "repo": "AgyDesk",
+   "tag": "v1.0.3",
+   "version": "v1.0.3",
+   "lang": "C#",
+   "icon": "sparkle",
+   "icon_file": "icons/agydesk.png",
+   "desc": "Portable Windows desktop workspace dedicated to Google Antigravity CLI (agy acp) with isolated OAuth, live quotas, rewind, MCP tools, and OLED dark UI.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "AgyDesk-v1.0.3-win-x64-portable.zip",
+     "size": "60.0 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "AgyDesk.exe",
+     "size": "65.5 MB"
+    }
+   ]
+  },
+  {
+   "name": "Muse-Desktop",
+   "repo": "Muse-Desktop",
+   "tag": "v1.0.0",
+   "version": "v1.0.0",
+   "lang": "C#",
+   "icon": "sparkle",
+   "icon_file": "icons/muse-desktop.png",
+   "desc": "Unofficial portable multi-account Windows desktop client for Muse AI (.NET 10, Avalonia UI 12, WebView2).",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "MuseDesktop-v1.0.0-win-x64-portable.zip",
+     "size": "65.2 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "MuseDesktop.exe",
+     "size": "70.9 MB"
+    }
+   ]
+  },
+  {
+   "name": "SysBar",
+   "repo": "SysBar",
+   "tag": "v1.0.0",
+   "version": "v1.0.0",
+   "lang": "C++",
+   "icon": "cpu",
+   "icon_file": "icons/sysbar.png",
+   "desc": "Ultra-lightweight native C++20 Windows 10/11 taskbar system monitor (CPU, GPU, RAM, Disk, Net, Storage, Sparklines) — 100% portable single-file.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "SysBar-v1.0.0-win-x64-portable.zip",
+     "size": "4.4 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "SysBar.exe",
+     "size": "11.1 MB"
+    }
+   ]
+  },
+  {
+   "name": "AppDock",
+   "repo": "AppDock",
+   "tag": "v1.0.2",
+   "version": "v1.0.2",
+   "lang": "C#",
+   "icon": "layers",
+   "icon_file": "icons/appdock.png",
+   "desc": "Universal portable Windows application launcher with macOS-style Desktop Dock, 3-Tab Launchpad, Top Status Bar, live window hover previews, and batch/single folder auto-scan (.NET 10 + Avalonia UI 12).",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "AppDock-v1.0.2-win-x64-portable.zip",
+     "size": "46.4 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "AppDock.exe",
+     "size": "51.6 MB"
+    }
+   ]
+  },
+  {
+   "name": "MCPilotUI",
+   "repo": "MCPilotUI",
+   "tag": "v1.1.3",
+   "version": "v1.1.3",
+   "lang": "C#",
+   "icon": "server",
+   "icon_file": "icons/mcpilotui.png",
+   "desc": "Portable Avalonia .NET 10 manager for a local MCP server with Cloudflare Tunnel and self-hosted frp tunnel — four modes: Cloudflare, frp, Both, and Fallback.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "MCPilotUI-v1.1.3-win-x64-portable.zip",
+     "size": "43.7 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "MCPilotUI.exe",
+     "size": "48.9 MB"
+    }
+   ]
+  },
+  {
+   "name": "MuGenAI",
+   "repo": "MuGenAI",
+   "tag": "v1.1.2",
+   "version": "v1.1.2",
+   "lang": "C#",
+   "icon": "sparkle",
+   "icon_file": "icons/mugenai.png",
+   "desc": "Portable Windows desktop client for Muse and Gemini, built with .NET 10, Avalonia UI 12, and WebView2.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "MuGenAI-v1.1.2-win-x64-portable.zip",
+     "size": "65.0 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "MuGenAI.exe",
+     "size": "70.7 MB"
+    }
+   ]
+  },
+  {
+   "name": "MuGenAI CEF",
+   "repo": "MuGenAI-CEF",
+   "tag": "v2.1.2",
+   "version": "v2.1.2",
+   "lang": "C#",
+   "icon": "sparkle",
+   "icon_file": "icons/mugenai-cef.png",
+   "desc": "Portable single-file Windows multi-account launcher and CEF desktop client for Muse and Gemini, built with .NET 10, Avalonia UI 12, and an on-demand CEF runtime.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "MuGenAI-CEF-v2.1.2-win-x64-portable.zip",
+     "size": "65.0 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "MuGenAI-CEF.exe",
+     "size": "70.7 MB"
+    }
+   ]
+  },
+  {
+   "name": "QuickFind",
+   "repo": "QuickFind",
+   "tag": "v1.0.1",
+   "version": "v1.0.1",
+   "lang": "C#",
+   "icon": "search",
+   "icon_file": "icons/quickfind.png",
+   "desc": "Portable instant Windows file and folder search utility built with .NET 10 and Avalonia UI, featuring hybrid NTFS MFT plus parallel indexing and live preview.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "QuickFind-v1.0.1-win-x64-portable.zip",
+     "size": "46.6 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "QuickFind.exe",
+     "size": "51.8 MB"
+    }
+   ]
+  },
+  {
+   "name": "SplitConnect",
+   "repo": "SplitConnect",
+   "tag": "v1.1.2",
+   "version": "v1.1.2",
+   "lang": "C#",
+   "icon": "shuffle",
+   "icon_file": "icons/splitconnect.png",
+   "desc": "Portable Windows per-application network adapter router (SOCKS5/HTTP CONNECT plus bound DNS) built with .NET 10 and Avalonia UI 12.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "SplitConnect-v1.1.2-win-x64-portable.zip",
+     "size": "44.7 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "SplitConnect.exe",
+     "size": "50.0 MB"
+    }
+   ]
+  },
+  {
+   "name": "DockDesk",
+   "repo": "DockDesk",
+   "tag": "v1.0.1",
+   "version": "v1.0.1",
+   "lang": "C#",
+   "icon": "layers",
+   "icon_file": "icons/dockdesk.png",
+   "desc": "Portable Windows desktop app (.NET 10 + Avalonia UI 12 + SSH.NET) for Multi-VPS readiness auditing, Docker Engine lifecycle, 3-source image management & container orchestration over SSH.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "DockDesk-v1.0.1-win-x64-portable.zip",
+     "size": "48.5 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "DockDesk.exe",
+     "size": "53.8 MB"
+    }
+   ]
+  },
+  {
+   "name": "WideGit",
+   "repo": "WideGit",
+   "tag": "v0.1.6",
+   "version": "v0.1.6",
+   "lang": "C#",
+   "icon": "git",
+   "icon_file": "icons/widegit.png",
+   "desc": "Native portable Windows Git clone and pull manager built with .NET 10 and Avalonia UI 12 — zero WebView2, parallel scanner, live clone progress, and safe.directory handling.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "WideGit-v0.1.6-win-x64-portable.zip",
+     "size": "41.6 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "WideGit.exe",
+     "size": "46.8 MB"
+    }
+   ]
+  },
+  {
+   "name": "WinSlim",
+   "repo": "WinSlim",
+   "tag": "v1.0.3",
+   "version": "v1.0.3",
+   "lang": "C#",
+   "icon": "feather",
+   "icon_file": "icons/winslim.png",
+   "desc": "Portable single-file Windows 10/11 runtime debloater, optimizer, Defender controller, and shell customizer built with .NET 10 and Avalonia UI 12.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "WinSlim-v1.0.3-win-x64-portable.zip",
+     "size": "45.0 MB"
+    },
+    {
+     "label": "Portable EXE",
+     "name": "WinSlim.exe",
+     "size": "50.2 MB"
+    }
+   ]
+  },
+  {
+   "name": "CheckUS",
+   "repo": "CheckUS",
+   "tag": "v1.0.0",
+   "version": "v1.0.0",
+   "lang": "C#",
+   "icon": "mail",
+   "icon_file": "https://raw.githubusercontent.com/aozora-kenzu/CheckUS/main/src/CheckUS.App/Assets/appicon.png",
+   "desc": "Portable bulk email validator with native DNS MX checks, zero-send SMTP port 25 verification, and SOCKS5 proxy support.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "CheckUS-v1.0.0-win-x64-portable.zip",
+     "size": "45.6 MiB"
+    },
+    {
+     "label": "Single EXE",
+     "name": "CheckUS.exe",
+     "size": "50.9 MiB"
+    }
+   ]
+  }
+ ]
 }

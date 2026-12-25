@@ -111,7 +111,7 @@ def app_icon(key):
 def app_icon_html(app):
     icon_file = app.get("icon_file")
     if icon_file:
-        src = icon_file.lstrip("/")
+        src = icon_file if icon_file.startswith("http") else icon_file.lstrip("/")
         img = (
             '<img class="app-img" src="' + e(src) + '" alt="" loading="lazy" '
             "onerror=\"this.remove();this.parentNode.querySelector('.app-svg-fallback').style.display='grid';\">"
