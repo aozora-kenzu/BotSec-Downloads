@@ -3,6 +3,9 @@
 ## [Unreleased]
 
 ### Added
+- KryonWeb Privacy Policy (`static/kryonweb/privacy.html`) and Terms of Service
+  (`static/kryonweb/terms.html`), under a per-app `kryonweb/` section pages for the Google OAuth consent screen,
+  included in the sitemap.
 - CheckUS card (26 apps total) with its real repository icon loaded
   from the CheckUS repo; `generate.py` now accepts absolute icon URLs.
 - VSocks card (27 apps total) with its real repository icon.

@@ -7,7 +7,8 @@ sizes), and renders a fully static site into dist/:
 
     dist/index.html    catalog page with cards + JSON-LD structured data
     dist/robots.txt    crawler rules pointing at the sitemap
-    dist/sitemap.xml   single-URL sitemap for the catalog page
+    dist/sitemap.xml   sitemap for the catalog and legal pages
+    dist/kryonweb/privacy.html, dist/kryonweb/terms.html   KryonWeb legal pages
     dist/CNAME         custom domain for GitHub Pages
     dist/style.css, dist/logo.png, dist/favicon.ico,
     dist/icons/, dist/fonts/   copied from static/
@@ -536,6 +537,16 @@ SITEMAP_XML = """<?xml version="1.0" encoding="UTF-8"?>
     <loc>https://apps.botsec.dev/</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://apps.botsec.dev/kryonweb/privacy</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://apps.botsec.dev/kryonweb/terms</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
 </urlset>
 """
