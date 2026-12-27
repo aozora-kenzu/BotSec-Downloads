@@ -6,6 +6,7 @@
 - CheckUS card (26 apps total) with its real repository icon loaded
   from the CheckUS repo; `generate.py` now accepts absolute icon URLs.
 - VSocks card (27 apps total) with its real repository icon.
+- AuthZ card (28 apps total) with its real repository icon.
 
 ### Changed
 - Meta description (and Open Graph/Twitter descriptions) is now built

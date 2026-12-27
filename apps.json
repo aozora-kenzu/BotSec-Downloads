@@ -594,6 +594,28 @@
      "size": "56.7 MiB"
     }
    ]
+  },
+  {
+   "name": "AuthZ",
+   "repo": "AuthZ",
+   "tag": "v1.0.0",
+   "version": "v1.0.0",
+   "lang": "C#",
+   "icon": "grid",
+   "icon_file": "https://raw.githubusercontent.com/aozora-kenzu/AuthZ/main/src/AuthZ.App/Assets/appicon.png",
+   "desc": "Portable Windows 2FA/OTP authenticator with TOTP/HOTP, screen, clipboard and image QR scanning, Google Authenticator migration, and a DPAPI + AES-256-GCM encrypted vault.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "AuthZ-v1.0.0-win-x64-portable.zip",
+     "size": "53.3 MiB"
+    },
+    {
+     "label": "Single EXE",
+     "name": "AuthZ.exe",
+     "size": "58.8 MiB"
+    }
+   ]
   }
  ]
 }
