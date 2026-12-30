@@ -10,6 +10,8 @@
   from the CheckUS repo; `generate.py` now accepts absolute icon URLs.
 - VSocks card (27 apps total) with its real repository icon.
 - AuthZ card (28 apps total) with its real repository icon.
+- KryonWeb card (29 apps total) with its real repository logo; portable
+  ZIP, single EXE and installer EXE from the v1.0.3 release.
 
 ### Changed
 - Meta description (and Open Graph/Twitter descriptions) is now built

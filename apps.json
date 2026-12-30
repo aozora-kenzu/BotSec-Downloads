@@ -616,6 +616,33 @@
      "size": "58.8 MiB"
     }
    ]
+  },
+  {
+   "name": "KryonWeb",
+   "repo": "KryonWeb",
+   "tag": "v1.0.3",
+   "version": "v1.0.3",
+   "lang": "Rust",
+   "icon": "globe",
+   "icon_file": "https://raw.githubusercontent.com/aozora-kenzu/KryonWeb/main/assets/logo.png",
+   "desc": "Lightweight portable Windows web browser by AKZ Team — 12 languages, tab groups, built-in ad/tracker Shield, Google sign-in and sync. ~4.6 MB, no install needed.",
+   "files": [
+    {
+     "label": "Portable ZIP",
+     "name": "KryonWeb-v1.0.3-win-x64-portable.zip",
+     "size": "3.2 MiB"
+    },
+    {
+     "label": "Single EXE",
+     "name": "KryonWeb.exe",
+     "size": "4.4 MiB"
+    },
+    {
+     "label": "Installer EXE",
+     "name": "KryonWeb-Setup.exe",
+     "size": "5.6 MiB"
+    }
+   ]
   }
  ]
 }
